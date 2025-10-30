@@ -1,0 +1,269 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #f9f9f9;
+    color: #050827;
+    margin: 0;
+    padding: 0;
+    direction: rtl;
+}
+
+.container {
+    max-width: 650px;
+    margin: 40px auto;
+    background: #fff;
+    padding: 30px 25px;
+    border-radius: 20px;
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.08);
+}
+
+.title, .admin-title {
+    font-size: 2.4em;
+    font-weight: 700;
+    margin-bottom: 25px;
+    text-align: center;
+    color: #050827;
+}
+
+.subtitle {
+    font-size: 1.6em;
+    font-weight: 600;
+    margin: 15px 0 20px 0;
+    color: #050827;
+    text-align: center;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 25px;
+    text-align: center;
+}
+
+thead th {
+    background-color: #050827;
+    color: white;
+    padding: 12px 8px;
+    border-radius: 15px 15px 0 0;
+}
+
+tbody tr {
+    border-bottom: 1px solid #ddd;
+}
+
+tbody tr:hover {
+    background-color: #f1f1f1;
+}
+
+tbody td {
+    padding: 12px 8px;
+}
+/* 
+.product-image {
+    width: 60px;
+    height: 60px;
+    object-fit: cover;
+    border-radius: 12px;
+} */
+
+img.product-image {
+    width: 80px;
+    height: 80px;
+    object-fit: cover;
+    border-radius: 8px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+img.product-image:hover {
+    transform: scale(2.4);
+    z-index: 999;
+    position: relative;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.3);
+}
+
+.button {
+    background-color: #050827;
+    color: #fff;
+    border: none;
+    padding: 12px 22px;
+    border-radius: 30px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.button:hover {
+    background-color: #0a3d62;
+}
+
+.primary-button {
+    background-color: #050827;
+}
+
+.primary-button:hover {
+    background-color: #0a3d62;
+}
+
+.delete-button {
+    background-color: #b83232;
+}
+
+.delete-button:hover {
+    background-color: #8b2727;
+}
+
+.edit-button {
+    background-color: #f0a500;
+    color: #050827;
+}
+
+.edit-button:hover {
+    background-color: #c67c00;
+}
+
+.link, .admin-link, .secondary-link {
+    display: inline-block;
+    margin-top: 15px;
+    color: #050827;
+    text-decoration: none;
+    font-weight: 700;
+    transition: color 0.3s ease;
+}
+
+.link:hover, .admin-link:hover, .secondary-link:hover {
+    color: #0a3d62;
+}
+
+.logout-link {
+    color: #b83232;
+    border-color: #b83232;
+}
+
+.logout-link:hover {
+    color: #8b2727;
+}
+
+.alert {
+    padding: 15px 20px;
+    margin-bottom: 25px;
+    border-radius: 15px;
+    font-weight: 600;
+    font-size: 1em;
+    text-align: center;
+}
+
+.success-alert {
+    background-color: #d4edda;
+    color: #155724;
+    border: 1.5px solid #c3e6cb;
+}
+
+.error-alert {
+    background-color: #f8d7da;
+    color: #721c24;
+    border: 1.5px solid #f5c6cb;
+}
+
+.form, form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    max-width: 450px;
+    margin: 0 auto 40px auto;
+    text-align: right;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    text-align: right;
+}
+
+.form-label {
+    margin-bottom: 6px;
+    font-weight: 700;
+    color: #050827;
+}
+
+.form-input, form input {
+    padding: 10px 15px;
+    font-size: 1em;
+    border-radius: 15px;
+    border: 1.5px solid #050827;
+    font-weight: 600;
+    color: #050827;
+    transition: border-color 0.3s ease;
+    direction: rtl;
+}
+
+.form-input:focus, form input:focus {
+    outline: none;
+    border-color: #0a3d62;
+}
+
+#addProductForm, #deleteProductForm, #editProductForm {
+    display: none;
+    flex-direction: column;
+    gap: 15px;
+    max-width: 450px;
+    margin: 20px auto 40px auto;
+}
+
+.admin-buttons-section {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-bottom: 30px;
+    flex-wrap: wrap;
+}
+
+.admin-links-section {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+@media (max-width: 500px) {
+    .admin-buttons-section {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .admin-button {
+        min-width: 100%;
+    }
+
+    table, thead, tbody, th, td, tr {
+        display: block;
+        text-align: right;
+    }
+
+    thead tr {
+        display: none;
+    }
+
+    tbody tr {
+        margin-bottom: 15px;
+        border: 1px solid #ddd;
+        border-radius: 15px;
+        padding: 15px;
+    }
+
+    tbody td {
+        padding: 10px 5px;
+        border-bottom: 1px solid #ddd;
+        position: relative;
+        padding-left: 50%;
+        text-align: right;
+    }
+
+    tbody td::before {
+        content: attr(data-label);
+        position: absolute;
+        left: 15px;
+        top: 10px;
+        font-weight: 700;
+        color: #050827;
+        white-space: nowrap;
+    }
+}
